@@ -34,6 +34,14 @@
       "url": "https://github.com/S-Mohammad-A/AnyPad-PS5-English/releases/download/AnyPad/AnyPad-PS5-0.5.5-beta.elf"
     },
     {
+      "id": "smoxa-ps5-new-overlay",
+      "name": "ps5-new-overlay",
+      "description": "Standalone in-game telemetry overlay for PlayStation 5 (Jailbreak) with real-time hardware monitoring, built-in Web configuration panel, and 12 live metrics",
+      "filename": "overlay_payload.elf",
+      "version": "1.0.19",
+      "url": "https://github.com/smoxa/ps5-new-overlay/releases/download/v1.0.19/overlay_payload.elf"
+    },
+    {
       "id": "zizc3-vi-patch",
       "name": "VI-Patch",
       "description": "VI patches for PS5",
