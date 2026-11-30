@@ -2,6 +2,14 @@
   "name": "Personal Repository",
   "payloads": [
     {
+      "id": "drakmor-shadowmountplus",
+      "name": "ShadowMountPlus",
+      "description": "Automated background auto-mounter payload for jailbroken PS5 consoles. Detects, mounts, and installs game backups from internal or external storage, with support for UFS, exFAT, PFS, and nested compressed PFS containers.",
+      "filename": "shadowmountplus.elf",
+      "version": "1.7beta12",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf"
+    },
+    {
       "id": "echostretch-kstuff-ng",
       "name": "kstuff-ng",
       "description": "",
