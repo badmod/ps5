@@ -2,6 +2,14 @@
   "name": "Personal Repository",
   "payloads": [
     {
+      "id": "echostretch-kstuff-ng",
+      "name": "kstuff-ng",
+      "description": "",
+      "filename": "kstuff.elf",
+      "version": "1.00",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf"
+    },
+    {
       "id": "zizc3-vi-patch",
       "name": "VI-Patch",
       "description": "VI patches for PS5",
