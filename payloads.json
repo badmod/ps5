@@ -18,6 +18,14 @@
       "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf"
     },
     {
+      "id": "lilpez-lpz-framegen",
+      "name": "LPZ-Framegen",
+      "description": "Frame generation for GTA VI on a jailbroken base PS5: 30 -> 60 FPS with MihawkGen + Guard",
+      "filename": "lpz_framegen.elf",
+      "version": "1.1.1",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.1.1/lpz_framegen.elf"
+    },
+    {
       "id": "s-mohammad-a-anypad-ps5-english",
       "name": "AnyPad-PS5-English",
       "description": "Free your PS5 from the DualSense — use DualShock 4, Xbox, Switch Pro, 8BitDo and any Bluetooth gamepad on a jailbroken PS5 / up to firmware 13.4/No icon Problem",
