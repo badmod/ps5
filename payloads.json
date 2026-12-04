@@ -8,16 +8,23 @@
       "filename": "shadowmountplus.elf",
       "version": "1.7beta12",
       "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
-      "released": "2026-11-08T20:02:14Z"
+      "author": "drakmor",
+      "source": "https://github.com/drakmor/ShadowMountPlus",
+      "last_update": "2026-11-08",
+      "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
+      "details_url": "https://raw.githubusercontent.com/drakmor/ShadowMountPlus/1.7/README.md"
     },
     {
       "id": "echostretch-kstuff-ng",
       "name": "kstuff-ng",
       "description": "",
       "filename": "kstuff.elf",
-      "version": "1.02",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
-      "released": "2026-12-02T00:31:12Z"
+      "version": "1.03",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
+      "author": "EchoStretch",
+      "source": "https://github.com/EchoStretch/kstuff-ng",
+      "last_update": "2026-12-03",
+      "checksum": "f14010100ae5eff5c198f28e66cbe93e5f00c6fc3a276036025ea1e414e3c701"
     },
     {
       "id": "s-mohammad-a-anypad-ps5-english",
@@ -26,16 +33,24 @@
       "filename": "AnyPad-PS5-0.5.5-beta.elf",
       "version": "AnyPad",
       "url": "https://github.com/S-Mohammad-A/AnyPad-PS5-English/releases/download/AnyPad/AnyPad-PS5-0.5.5-beta.elf",
-      "released": "2026-10-04T16:54:03Z"
+      "author": "S-Mohammad-A",
+      "source": "https://github.com/S-Mohammad-A/AnyPad-PS5-English",
+      "last_update": "2026-10-04",
+      "checksum": "0947a56630c54d763a5999eb6e89c3382e3ecf0234d782b2956418c1f6f87677",
+      "details_url": "https://raw.githubusercontent.com/S-Mohammad-A/AnyPad-PS5-English/main/README.md"
     },
     {
       "id": "zizc3-vi-patch",
       "name": "VI-Patch",
       "description": "VI patches for PS5",
       "filename": "vi-patch.elf",
-      "version": "1.9.1",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.1/vi-patch.elf",
-      "released": "2026-12-02T03:54:41Z"
+      "version": "1.9.2",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.2/vi-patch.elf",
+      "author": "ZiZc3",
+      "source": "https://github.com/ZiZc3/VI-Patch",
+      "last_update": "2026-12-03",
+      "checksum": "5b03645fd5d0e152eca5b7cb4bb81b2ab3fa55af9f99ce4ed5082aeacc97ad05",
+      "details_url": "https://raw.githubusercontent.com/ZiZc3/VI-Patch/main/README.md"
     }
   ]
 }
