@@ -2,18 +2,6 @@
   "name": "Personal Repository",
   "payloads": [
     {
-      "id": "echostretch-kstuff-ng",
-      "name": "kstuff-ng",
-      "description": "",
-      "filename": "kstuff.elf",
-      "version": "1.04",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
-      "author": "EchoStretch",
-      "source": "https://github.com/EchoStretch/kstuff-ng",
-      "last_update": "2026-12-04",
-      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00"
-    },
-    {
       "id": "s-mohammad-a-anypad-ps5-english",
       "name": "AnyPad-PS5-English",
       "description": "Free your PS5 from the DualSense — use DualShock 4, Xbox, Switch Pro, 8BitDo and any Bluetooth gamepad on a jailbroken PS5 / up to firmware 13.4/No icon Problem",
