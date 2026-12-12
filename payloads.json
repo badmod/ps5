@@ -52,6 +52,19 @@
       "last_update": "2026-12-04",
       "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
       "details_url": "https://raw.githubusercontent.com/Swordpdf/ps5-mvfg/main/README.md"
+    },
+    {
+      "id": "botopy-dev-anyace",
+      "name": "AnyACE",
+      "description": "AnyACE — use supported controllers as virtual DualSense pads on a jailbroken PS5, with verified NexHEN USB-to-wireless DualShock pairing.",
+      "filename": "AnyACE-PS5-0.9.3-nexhen-usb-pair-fix1.elf",
+      "version": "0.9.3-nexhen-usb-pair-fix1",
+      "url": "https://github.com/botopy-dev/AnyACE/releases/download/v0.9.3-nexhen-usb-pair-fix1/AnyACE-PS5-0.9.3-nexhen-usb-pair-fix1.elf",
+      "author": "botopy-dev",
+      "source": "https://github.com/botopy-dev/AnyACE",
+      "last_update": "2026-12-12",
+      "checksum": "5323d7329d87c8f499ef710c0de660d34de1ac1d9ef03591fe089b959aaff8e1",
+      "details_url": "https://raw.githubusercontent.com/botopy-dev/AnyACE/main/README.md"
     }
   ]
 }
