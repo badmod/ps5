@@ -28,19 +28,6 @@
       "details_url": "https://raw.githubusercontent.com/ZiZc3/VI-Patch/main/README.md"
     },
     {
-      "id": "lilpez-lpz-framegen",
-      "name": "LPZ-Framegen",
-      "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
-      "filename": "lpz_framegen.elf",
-      "version": "2.0",
-      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v2.0/lpz_framegen.elf",
-      "author": "Lilpez",
-      "source": "https://github.com/Lilpez/LPZ-Framegen",
-      "last_update": "2026-12-16",
-      "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
-      "details_url": "https://raw.githubusercontent.com/Lilpez/LPZ-Framegen/main/README.md"
-    },
-    {
       "id": "swordpdf-ps5-mvfg-auto-mvfg120",
       "name": "auto-mvfg120",
       "description": "Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu",
