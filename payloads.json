@@ -13,6 +13,19 @@
       "last_update": "2026-12-24",
       "checksum": "df21646dd6c4c8407db4c95c714e91f2817886d99521ddf961ffbcec69a52545",
       "details_url": "https://raw.githubusercontent.com/APOTHEKKER/GrandTheftMenu/main/README.md"
+    },
+    {
+      "id": "lowbit-leonida-enhanced-edition",
+      "name": "leonida-enhanced-edition",
+      "description": "GTA VI fixes and quality of life payload for jailbroken PS5. Only tested, working features.",
+      "filename": "leonida-ee.elf",
+      "version": "3.0.1",
+      "url": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.0.1/leonida-ee.elf",
+      "author": "lowbit",
+      "source": "https://github.com/lowbit/leonida-enhanced-edition",
+      "last_update": "2026-12-26",
+      "checksum": "ca63eb2fa6bec5249a664a4516e24b8929c6a9ddbb06f88543718c9a2439d6ff",
+      "details_url": "https://raw.githubusercontent.com/lowbit/leonida-enhanced-edition/main/README.md"
     }
   ]
 }
