@@ -1,1 +1,1 @@
-https://github.com/APOTHEKKER/GrandTheftMenu#GTM_Loader.elf
+https://github.com/APOTHEKKER/GrandTheftMenu#GTM+VT_1003_Loader.elf,GTM_1003.elf,GTM_1003_Loader.elf
